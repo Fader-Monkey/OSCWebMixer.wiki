@@ -12,7 +12,7 @@ First off here is the hardware used.
 
 
 ## Setting up the Pi 
-1: Download this image file  
+1: Download this [Image File](https://github.com/Fader-Monkey/OSCWebMixer/tags)  
 
 2: Unzip the file
 
