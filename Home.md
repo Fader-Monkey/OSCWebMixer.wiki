@@ -1,4 +1,4 @@
-Welcome to the OSCWebMixer wiki!
+# Welcome to the OSCWebMixer wiki!
 
 this is a fork of the main application. The reason for this is to install the application on a Raspberry Pi and have it run headless.
 
@@ -11,7 +11,7 @@ First off here is the hardware used.
 
 
 
-Setting up the Pi 
+## Setting up the Pi 
 1: Download this image file  
 
 2: Unzip the file
