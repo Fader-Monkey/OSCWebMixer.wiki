@@ -5,9 +5,9 @@ this is a fork of the main application. The reason for this is to install the ap
 the application is the same so all the configuration guides line up, but there are added instructions for configuring the Pi.
 
 First off here is the hardware used.
-Raspberry Pi v4 4Gig ram
-32gig Samsung micro SD, (any 32 gig or larger SD card that works with a pi will also work)
-gigabit network switch (if you are using a waves network switch this can be added to the same switch)
+* Raspberry Pi v4 4Gig ram
+* 32gig Samsung micro SD, (any 32 gig or larger SD card that works with a pi will also work)
+* gigabit network switch (if you are using a waves network switch this can be added to the same switch)
 
 
 
