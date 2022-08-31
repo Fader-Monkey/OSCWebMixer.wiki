@@ -22,7 +22,7 @@ First off here is the hardware used.
 
 Password: digico
 
-5: change config file. `Sudo nano config/default.json`
+5: change config file. `sudo nano config/default.json`
 
 Change what you need (eg number of auxes, if the auxes are stereo, what channels to ignore. etc)
 
