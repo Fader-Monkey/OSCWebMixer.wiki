@@ -30,9 +30,13 @@ Change what you need (eg number of auxes, if the auxes are stereo, what channels
 
 7:copy config file over to secondary config folder. `sudo cp config/ OSCWebMixer-main/ -r`
 
-8:Reboot. `Sudo reboot`
+8: Stop the startup service `sudo systemctl stop oscwebmixer.service`
 
-9:to test if it is running ssh back in, and run this command to see the status of the application. `sudo systemctl status oscwebmixer.service` 
+9:enable service to start on boot. `sudo systemctl enable oscwebmixer.service`
+
+10:Reboot. `Sudo reboot`
+
+11:to test if it is running ssh back in, and run this command to see the status of the application. `sudo systemctl status oscwebmixer.service` 
 
 
  
