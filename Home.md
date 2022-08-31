@@ -30,9 +30,9 @@ Change what you need (eg number of auxes, if the auxes are stereo, what channels
 
 7:copy config file over to secondary config folder. `sudo cp config/ OSCWebMixer-main/ -r`
 
-8: Stop the startup service `sudo systemctl stop oscwebmixer.service`
+8:Stop the startup service `sudo systemctl stop oscwebmixer.service`
 
-9:enable service to start on boot. `sudo systemctl enable oscwebmixer.service`
+9:Enable service to start on boot. `sudo systemctl enable oscwebmixer.service`
 
 10:Reboot. `Sudo reboot`
 
